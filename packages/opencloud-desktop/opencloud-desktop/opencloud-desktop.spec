@@ -1,10 +1,10 @@
 Name:           opencloud-desktop
-Version:        4.0.0
+Version:        5.0.0
 Release:        1%{?dist}
 Summary:        Desktop synchronization client for OpenCloud
 License:        GPL-2.0-or-later
 URL:            https://opencloud.eu
-Source0:        https://github.com/opencloud-eu/desktop/archive/refs/tags/v4.0.0.tar.gz#/desktop-4.0.0.tar.gz
+Source0:        https://github.com/opencloud-eu/desktop/archive/refs/tags/v5.0.0.tar.gz#/desktop-5.0.0.tar.gz
 BuildRequires:  cmake
 BuildRequires:  gcc-c++
 BuildRequires:  extra-cmake-modules
@@ -68,5 +68,8 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/*.desktop
 %{_libdir}/cmake/OpenCloud/
 
 %changelog
+* Wed Dec 02 2026 copr-bot <copr-bot@fabian-haenel.dev> - 5.0.0-1
+- Update to 5.0.0
+
 * Tue Sep 22 2026 copr-bot <copr-bot@fabian-haenel.dev> - 4.0.0-1
 - Update to 4.0.0
